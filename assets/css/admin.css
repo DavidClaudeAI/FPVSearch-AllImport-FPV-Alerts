@@ -1,0 +1,139 @@
+/**
+ * FPV Alerts - Styles Admin
+ *
+ * @package FPV_Alerts
+ * @since 1.0.0
+ */
+
+/* Dashboard Stats */
+.fpv-alerts-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.fpv-alerts-stat-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    transition: box-shadow 0.2s;
+}
+
+.fpv-alerts-stat-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.fpv-alerts-stat-number {
+    display: block;
+    font-size: 36px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.fpv-alerts-stat-label {
+    display: block;
+    color: #646970;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* Info Box */
+.fpv-alerts-info-box {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.fpv-alerts-info-box h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.fpv-alerts-info-box ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.fpv-alerts-info-box li {
+    margin-bottom: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.fpv-alerts-info-box li:last-child {
+    border-bottom: none;
+}
+
+/* Status Badges */
+.fpv-alerts-status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.fpv-alerts-status-active {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.fpv-alerts-status-triggered {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.fpv-alerts-status-expired {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.fpv-alerts-status-cancelled {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Table Enhancements */
+.wp-list-table .column-id {
+    width: 60px;
+}
+
+.wp-list-table .column-status {
+    width: 100px;
+}
+
+.wp-list-table .column-actions {
+    width: 120px;
+}
+
+/* Filters */
+.fpv-alerts-filters {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .fpv-alerts-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .fpv-alerts-stat-number {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .fpv-alerts-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
